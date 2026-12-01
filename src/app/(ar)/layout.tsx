@@ -22,6 +22,7 @@ export const metadata: Metadata = {
   applicationName: "معرض أعمال يازد الأشقر",
   authors: [{ name: "Yazed Al-Ashkar", url: SITE_URL }],
   creator: "Yazed Al-Ashkar",
+  verification: { google: "W0ElaeZaewWwHqaRF85e_kcWcd_L7wEsuMmNEqieJ5Y" },
   icons: { icon: "/icon.svg", shortcut: "/icon.svg", apple: "/icon.svg" },
   alternates: {
     canonical: "/ar",
