@@ -1,4 +1,5 @@
-const configuredSiteUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://yazed-alashkar.vercel.app";
+const configuredSiteUrl =
+  process.env.NEXT_PUBLIC_SITE_URL || "https://yazedalashkar-silver-guacamole.vercel.app";
 
 export const SITE_URL = configuredSiteUrl.replace(/\/+$/, "");
 

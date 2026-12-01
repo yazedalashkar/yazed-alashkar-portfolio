@@ -5,7 +5,7 @@ export const profile = {
   education: "Software Engineering student at Computer Technology Institute, Homs University",
   handle: "@codewhiz.1",
   book: { title: "Mezan Al-Rouh", titleArabic: "ميزان الروح" },
-  email: "hello@example.com", // TODO: Replace with Yazed's preferred public contact email.
+  email: "yazedalashkar44@gmail.com",
   socials: {
     github: "https://github.com/yazedalashkar",
     instagram: "https://www.instagram.com/codewhiz.1/",
