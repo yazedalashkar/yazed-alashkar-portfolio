@@ -15,7 +15,7 @@ Visit [http://localhost:3000](http://localhost:3000). Create a `.env.local` file
 NEXT_PUBLIC_SITE_URL=https://your-domain.example
 ```
 
-The default is `https://yazed-alashkar.vercel.app`. Keep the value consistent with the production domain. Build and run the production version with:
+The default production URL is `https://yazedalashkar-silver-guacamole.vercel.app`. Keep the value consistent with the production domain. Build and run the production version with:
 
 ```bash
 npm run build
@@ -26,7 +26,6 @@ npm start
 
 Update the centralized profile in `src/data/profile.ts` and replace these placeholders with verified details:
 
-- `hello@example.com` with Yazed's preferred public contact email.
 - The GitHub-sourced profile photo in `public/profile-avatar.jpg` if Yazed prefers a different image.
 - The `x`, `medium`, and `devto` entries with verified social profile URLs. Keep unavailable profiles unset; they are intentionally excluded from structured-data `sameAs`.
 - The GitHub and Instagram URLs in `src/data/profile.ts` if either account changes.
