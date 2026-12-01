@@ -1,3 +1,4 @@
+import Image from "next/image";
 import { profile, projects } from "@/data/profile";
 import { getStructuredData } from "@/lib/schema";
 
@@ -33,7 +34,7 @@ const copy = {
     writingLink: "Find me on Instagram",
     contactLabel: "Have a good one in mind?",
     contactTitle: "Let's make it real.",
-    contactText: "For collaborations, ideas, or a friendly hello, reach out by email or find me on GitHub and Instagram.",
+    contactText: "For collaborations, ideas, or a friendly hello, reach out by email or find me on GitHub, Instagram, LinkedIn, and YouTube.",
     email: "Email me",
     footer: "Designed and built with care.",
     language: "العربية",
@@ -65,7 +66,7 @@ const copy = {
     writingLink: "تابعني على إنستغرام",
     contactLabel: "هل لديك فكرة جميلة؟",
     contactTitle: "لنجعلها واقعاً.",
-    contactText: "للتعاون أو تبادل الأفكار أو حتى إلقاء التحية، راسلني أو تابعني على GitHub وإنستغرام.",
+    contactText: "للتعاون أو تبادل الأفكار أو حتى إلقاء التحية، راسلني أو تابعني على GitHub وإنستغرام ولينكدإن ويوتيوب.",
     email: "راسلني",
     footer: "صُمم ونُفذ بعناية.",
     language: "English",
@@ -131,12 +132,18 @@ export function PortfolioPage({ locale }: { locale: Locale }) {
               </a>
             </div>
           </div>
-          <div className="glass relative mx-auto flex aspect-square w-full max-w-[340px] items-center justify-center overflow-hidden rounded-[2rem]" role="img" aria-label="Yazed Al-Ashkar monogram">
+          <div className="glass relative mx-auto flex aspect-square w-full max-w-[340px] items-center justify-center overflow-hidden rounded-[2rem]">
             <div className="absolute inset-5 rounded-[1.5rem] border border-white/10" />
             <div className="absolute size-48 rounded-full bg-[var(--accent)] opacity-10 blur-3xl" />
-            <div className="relative flex size-40 items-center justify-center rounded-full border border-white/15 bg-white/[0.04] text-5xl font-semibold tracking-[-0.08em]">
-              <span>Y</span><span className="text-[var(--accent)]">A</span>
-            </div>
+            <Image
+              src="/profile-avatar.jpg"
+              alt={profile.name}
+              width={460}
+              height={460}
+              sizes="(max-width: 768px) 192px, 220px"
+              loading="eager"
+              className="relative z-10 size-48 rounded-full border border-white/15 object-cover shadow-2xl"
+            />
             <span className="absolute bottom-8 text-xs tracking-[0.3em] text-white/45">HOMS · SYRIA</span>
           </div>
         </section>
@@ -213,6 +220,8 @@ export function PortfolioPage({ locale }: { locale: Locale }) {
             <div className="mt-10 flex flex-wrap gap-x-6 gap-y-3 border-t border-white/10 pt-6 text-sm text-[var(--muted)]">
               <a className="hover:text-white" href={profile.socials.github} target="_blank" rel="noopener noreferrer">GitHub <Arrow diagonal /></a>
               <a className="hover:text-white" href={profile.socials.instagram} target="_blank" rel="noopener noreferrer">Instagram <Arrow diagonal /></a>
+              <a className="hover:text-white" href={profile.socials.linkedin} target="_blank" rel="noopener noreferrer">LinkedIn <Arrow diagonal /></a>
+              <a className="hover:text-white" href={profile.socials.youtube} target="_blank" rel="noopener noreferrer">YouTube <Arrow diagonal /></a>
               <span className="text-white/35">{profile.handle}</span>
             </div>
           </div>

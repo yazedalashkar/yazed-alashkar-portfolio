@@ -27,13 +27,13 @@ npm start
 Update the centralized profile in `src/data/profile.ts` and replace these placeholders with verified details:
 
 - `hello@example.com` with Yazed's preferred public contact email.
-- The monogram illustration in `src/components/portfolio-page.tsx` with an approved profile avatar, if desired.
-- The `linkedin`, `youtube`, `x`, `medium`, and `devto` entries with verified social profile URLs. Keep unavailable profiles unset; they are intentionally excluded from structured-data `sameAs`.
+- The GitHub-sourced profile photo in `public/profile-avatar.jpg` if Yazed prefers a different image.
+- The `x`, `medium`, and `devto` entries with verified social profile URLs. Keep unavailable profiles unset; they are intentionally excluded from structured-data `sameAs`.
 - The GitHub and Instagram URLs in `src/data/profile.ts` if either account changes.
 - `NEXT_PUBLIC_SITE_URL` with the final custom domain (or leave the provided Vercel URL).
 - Project descriptions and CVCheaker's live URL when verified details are available.
 
-The LinkedIn, YouTube, X, Medium, and Dev.to fields are intentionally `null` and marked with TODOs. No unverified profile, project detail, or contact address is presented as fact.
+The LinkedIn and YouTube URLs are the profiles supplied for this deployment. X, Medium, and Dev.to remain intentionally unset and marked with TODOs. No unverified project detail or contact address is presented as fact.
 
 ## Deploy to Vercel
 

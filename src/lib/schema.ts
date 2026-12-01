@@ -20,7 +20,12 @@ export function getStructuredData() {
           name: "Computer Technology Institute, Homs University",
         },
         knowsAbout: ["Front-end web development", "Artificial intelligence solutions", "Software engineering"],
-        sameAs: [profile.socials.github, profile.socials.instagram],
+        sameAs: [
+          profile.socials.github,
+          profile.socials.instagram,
+          profile.socials.linkedin,
+          profile.socials.youtube,
+        ],
       },
       {
         "@type": "WebSite",

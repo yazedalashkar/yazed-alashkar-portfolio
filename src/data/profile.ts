@@ -9,10 +9,8 @@ export const profile = {
   socials: {
     github: "https://github.com/yazedalashkar",
     instagram: "https://www.instagram.com/codewhiz.1/",
-    // TODO: Replace with Yazed's verified LinkedIn URL.
-    linkedin: null as string | null,
-    // TODO: Replace with Yazed's verified YouTube URL.
-    youtube: null as string | null,
+    linkedin: "https://www.linkedin.com/in/yazed-alashkar-160621351",
+    youtube: "https://youtube.com/@mus-aic?si=jm5oj3VEcrbfMLzk",
     // TODO: Replace with Yazed's verified X URL.
     x: null as string | null,
     // TODO: Replace with Yazed's verified Medium URL.
