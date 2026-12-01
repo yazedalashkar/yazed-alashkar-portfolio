@@ -1,0 +1,93 @@
+@import "tailwindcss";
+
+:root {
+  color-scheme: dark;
+  --background: #090b10;
+  --foreground: #f3f5f8;
+  --muted: #9da5b3;
+  --accent: #b7f36b;
+  --panel: rgba(18, 22, 30, 0.72);
+  --line: rgba(255, 255, 255, 0.09);
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-inter);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  background: var(--background);
+}
+
+body {
+  min-height: 100vh;
+  margin: 0;
+  background:
+    radial-gradient(ellipse at 50% -18%, rgba(119, 164, 74, 0.14), transparent 42rem),
+    radial-gradient(ellipse at 100% 55%, rgba(45, 70, 111, 0.1), transparent 34rem),
+    var(--background);
+  color: var(--foreground);
+  font-family: var(--font-inter), var(--font-arabic), Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+[lang="ar"] body,
+[dir="rtl"] {
+  font-family: var(--font-arabic), var(--font-inter), sans-serif;
+}
+
+::selection {
+  color: #0c1008;
+  background: var(--accent);
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+a:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 4px;
+}
+
+.shell {
+  width: min(1120px, calc(100% - 32px));
+  margin-inline: auto;
+}
+
+.glass {
+  border: 1px solid var(--line);
+  background: var(--panel);
+  box-shadow: 0 24px 80px rgba(0, 0, 0, 0.16);
+  backdrop-filter: blur(18px);
+}
+
+.eyebrow {
+  color: var(--accent);
+  font-size: 0.76rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.section-anchor {
+  scroll-margin-top: 6rem;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
