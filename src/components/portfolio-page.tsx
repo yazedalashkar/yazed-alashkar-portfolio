@@ -31,7 +31,7 @@ const copy = {
     writingLabel: "Beyond the screen",
     writingTitle: "Ideas worth sharing.",
     writingText: "I share technical content as @codewhiz.1 and am working on a book titled Mezan Al-Rouh (ميزان الروح).",
-    writingLink: "Find me on Instagram",
+    writingLink: "Follow @codewhiz.1 on Instagram",
     contactLabel: "Have a good one in mind?",
     contactTitle: "Let's make it real.",
     contactText: "For collaborations, ideas, or a friendly hello, reach out by email or find me on GitHub, Instagram, LinkedIn, and YouTube.",
@@ -63,7 +63,7 @@ const copy = {
     writingLabel: "أفكار خارج الشاشة",
     writingTitle: "أفكار تستحق المشاركة.",
     writingText: "أشارك محتوى تقنياً عبر @codewhiz.1 وأعمل على كتاب بعنوان ميزان الروح (Mezan Al-Rouh).",
-    writingLink: "تابعني على إنستغرام",
+    writingLink: "تابع codewhiz.1 على إنستغرام",
     contactLabel: "هل لديك فكرة جميلة؟",
     contactTitle: "لنجعلها واقعاً.",
     contactText: "للتعاون أو تبادل الأفكار أو حتى إلقاء التحية، راسلني أو تابعني على GitHub وإنستغرام ولينكدإن ويوتيوب.",
@@ -217,10 +217,9 @@ export function PortfolioPage({ locale }: { locale: Locale }) {
             </div>
             <div className="mt-10 flex flex-wrap gap-x-6 gap-y-3 border-t border-white/10 pt-6 text-sm text-[var(--muted)]">
               <a className="hover:text-white" href={profile.socials.github} target="_blank" rel="noopener noreferrer">GitHub <Arrow diagonal /></a>
-              <a className="hover:text-white" href={profile.socials.instagram} target="_blank" rel="noopener noreferrer">Instagram <Arrow diagonal /></a>
+              <a className="hover:text-white" href={profile.socials.instagram} target="_blank" rel="noopener noreferrer">Instagram · {profile.handle} <Arrow diagonal /></a>
               <a className="hover:text-white" href={profile.socials.linkedin} target="_blank" rel="noopener noreferrer">LinkedIn <Arrow diagonal /></a>
               <a className="hover:text-white" href={profile.socials.youtube} target="_blank" rel="noopener noreferrer">YouTube <Arrow diagonal /></a>
-              <span className="text-white/35">{profile.handle}</span>
             </div>
           </div>
         </section>
