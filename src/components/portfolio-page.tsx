@@ -132,19 +132,17 @@ export function PortfolioPage({ locale }: { locale: Locale }) {
               </a>
             </div>
           </div>
-          <div className="glass relative mx-auto flex aspect-square w-full max-w-[340px] items-center justify-center overflow-hidden rounded-[2rem]">
-            <div className="absolute inset-5 rounded-[1.5rem] border border-white/10" />
+          <div className="glass relative mx-auto flex aspect-[4/5] w-full max-w-[320px] items-center justify-center overflow-hidden rounded-[2rem]">
             <div className="absolute size-48 rounded-full bg-[var(--accent)] opacity-10 blur-3xl" />
             <Image
               src="/profile-avatar.jpg"
               alt={profile.name}
-              width={460}
-              height={460}
-              sizes="(max-width: 768px) 192px, 220px"
+              width={720}
+              height={1290}
+              sizes="(max-width: 768px) 280px, 320px"
               loading="eager"
-              className="relative z-10 size-48 rounded-full border border-white/15 object-cover shadow-2xl"
+              className="relative z-10 size-full object-contain"
             />
-            <span className="absolute bottom-8 text-xs tracking-[0.3em] text-white/45">HOMS · SYRIA</span>
           </div>
         </section>
 
