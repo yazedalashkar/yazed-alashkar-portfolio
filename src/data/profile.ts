@@ -8,7 +8,7 @@ export const profile = {
   email: "yazedalashkar44@gmail.com",
   socials: {
     github: "https://github.com/yazedalashkar",
-    instagram: "https://www.instagram.com/codewhiz.1/",
+    instagram: "https://www.instagram.com/codewhiz.1",
     linkedin: "https://www.linkedin.com/in/yazed-alashkar-160621351",
     youtube: "https://youtube.com/@mus-aic?si=jm5oj3VEcrbfMLzk",
     // TODO: Replace with Yazed's verified X URL.
@@ -69,6 +69,18 @@ export const projects: Project[] = [
     categoryAr: "مشروع",
     description: "A project by Yazed Al-Ashkar. More details will be added soon.",
     descriptionAr: "مشروع من تطوير يازد الأشقر. ستُضاف التفاصيل لاحقاً.",
+    featured: true,
+  },
+  {
+    slug: "codewhiz1",
+    name: "CodeWhiz.1",
+    category: "Code archive",
+    categoryAr: "أرشيف أكواد",
+    description:
+      "An Arabic-language archive of CodeWhiz.1 projects, with source code available to download as ZIP files.",
+    descriptionAr:
+      "أرشيف لمشاريع codewhiz.1 باللغة العربية، يتيح تحميل الأكواد المصدرية جاهزة بصيغة ZIP.",
+    url: "https://codewhiz1.vercel.app",
     featured: true,
   },
 ];
