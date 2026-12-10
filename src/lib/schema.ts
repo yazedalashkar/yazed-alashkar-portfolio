@@ -10,16 +10,20 @@ export function getStructuredData() {
       {
         "@type": "Person",
         "@id": personId,
-        name: profile.name,
-        alternateName: profile.nameArabic,
+        name: profile.nameArabic,
+        alternateName: profile.name,
         jobTitle: profile.role,
         description:
-          "Front-end web developer and AI solutions builder, and Software Engineering student at Computer Technology Institute, Homs University.",
-        alumniOf: {
+          "طالب سنة ثانية في المعهد التقاني للحاسوب بجامعة حمص في سوريا، ومطور واجهات ويب باستخدام React وNext.js يبحث عن فرصة عمل مبتدئة.",
+        homeLocation: {
+          "@type": "Place",
+          name: profile.location,
+        },
+        affiliation: {
           "@type": "EducationalOrganization",
           name: "Computer Technology Institute, Homs University",
         },
-        knowsAbout: ["Front-end web development", "Artificial intelligence solutions", "Software engineering"],
+        knowsAbout: ["React", "Next.js", "Front-end web development"],
         sameAs: [
           profile.socials.github,
           profile.socials.instagram,
@@ -31,14 +35,14 @@ export function getStructuredData() {
         "@type": "WebSite",
         "@id": `${SITE_URL}/#website`,
         url: SITE_URL,
-        name: `${profile.name} Portfolio`,
+        name: `${profile.nameArabic} | ${profile.name} Portfolio`,
         inLanguage: ["en", "ar"],
         publisher: { "@id": personId },
       },
       {
         "@type": "ItemList",
         "@id": `${SITE_URL}/#featured-projects`,
-        name: "Featured projects",
+        name: "مشاريع يازد الأشقر المختارة",
         itemListElement: projects.filter((project) => project.featured).map((project, index) => ({
           "@type": "ListItem",
           position: index + 1,
@@ -47,6 +51,7 @@ export function getStructuredData() {
             name: project.name,
             url: project.url || `${SITE_URL}/projects/${project.slug}`,
             applicationCategory: project.category,
+            description: project.description,
             creator: { "@id": personId },
           },
         })),

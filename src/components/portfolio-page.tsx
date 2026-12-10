@@ -8,21 +8,21 @@ const copyrightYear = new Date().getFullYear();
 
 const copy = {
   en: {
-    availability: "Building thoughtful digital experiences",
+    availability: "Open to entry-level opportunities",
     navAbout: "About",
     navProjects: "Projects",
     navWriting: "Writing",
     navContact: "Contact",
-    role: "Front-end developer · AI solutions builder",
-    intro: "I turn ideas into useful, considered digital products.",
-    bio: "I'm a Software Engineering student at the Computer Technology Institute, Homs University. I enjoy building clear, responsive web experiences and exploring practical ways to bring AI into everyday products.",
+    role: "React & Next.js developer · seeking an opportunity",
+    intro: "I’m looking for an opportunity to grow by building useful software.",
+    bio: "I’m a second-year student at the Computer Technology Institute, Homs University, in Homs, Syria. I build responsive web interfaces with React and Next.js and am looking for an entry-level role. I’m also open to opportunities around software, interface design, and AI-powered products.",
     cta: "Explore my work",
     contactCta: "Get in touch",
     aboutLabel: "A little about me",
     aboutTitle: "Curiosity, craft, and a bias for making.",
-    aboutText: "My work lives where thoughtful interface design meets useful technology. I build on the web, learn by shipping, and share what I discover along the way.",
+    aboutText: "My current hands-on work focuses on React and Next.js interfaces. I’m open to roles across software and programming, with room to grow into interface design and AI-powered products.",
     education: "Currently studying",
-    educationText: "Software Engineering · Computer Technology Institute, Homs University",
+    educationText: "Second year · Computer Technology Institute, Homs University · Homs, Syria",
     projectsLabel: "Selected work",
     projectsTitle: "A few things I've been building.",
     viewProject: "View project",
@@ -30,31 +30,31 @@ const copy = {
     details: "Project details",
     writingLabel: "Beyond the screen",
     writingTitle: "Ideas worth sharing.",
-    writingText: "I share technical content as @codewhiz.1 and am working on a book titled Mezan Al-Rouh (ميزان الروح).",
-    writingLink: "Follow @codewhiz.1 on Instagram",
+    writingText: "I share updates on Instagram and keep building software projects on GitHub.",
+    writingLink: "Follow Yazed on Instagram",
     contactLabel: "Have a good one in mind?",
     contactTitle: "Let's make it real.",
-    contactText: "For collaborations, ideas, or a friendly hello, reach out by email or find me on GitHub, Instagram, LinkedIn, and YouTube.",
+    contactText: "For junior software development opportunities or related projects, email me or connect on Instagram and GitHub.",
     email: "Email me",
     footer: "Designed and built with care.",
     language: "العربية",
   },
   ar: {
-    availability: "أبني تجارب رقمية مدروسة",
+    availability: "أبحث حالياً عن فرصة عمل مبتدئة",
     navAbout: "نبذة",
     navProjects: "المشاريع",
     navWriting: "المحتوى",
     navContact: "تواصل",
-    role: "مطور واجهات أمامية · بانٍ لحلول الذكاء الاصطناعي",
-    intro: "أحوّل الأفكار إلى منتجات رقمية مفيدة ومدروسة.",
-    bio: "أنا طالب هندسة برمجيات في المعهد التقاني للحاسوب بجامعة حمص. أحب بناء تجارب ويب واضحة ومتجاوبة، واستكشاف طرق عملية لإضافة الذكاء الاصطناعي إلى المنتجات اليومية.",
+    role: "مطور واجهات ويب بـ React وNext.js · متاح لفرص عمل مبتدئة",
+    intro: "أبحث عن فرصة أبدأ من خلالها مسيرتي في تطوير البرمجيات.",
+    bio: "أنا طالب سنة ثانية في المعهد التقاني للحاسوب بجامعة حمص، في حمص، سوريا. أطور واجهات ويب باستخدام React وNext.js، وأبحث عن فرص مبتدئة في البرمجة وتطوير الويب، ومنفتح على فرص مرتبطة بتصميم الواجهات ومنتجات الذكاء الاصطناعي.",
     cta: "اكتشف أعمالي",
     contactCta: "تواصل معي",
     aboutLabel: "نبذة عني",
     aboutTitle: "فضول، وإتقان، وشغف بصناعة الأشياء.",
-    aboutText: "تجمع أعمالي بين تصميم الواجهات المدروس والتقنيات المفيدة. أبني على الويب، وأتعلم من خلال التنفيذ، وأشارك ما أكتشفه في الطريق.",
+    aboutText: "أركز في مشاريعي الحالية على تطوير الواجهات باستخدام React وNext.js. أبحث عن فرصة مناسبة في البرمجيات والبرمجة، ومنفتح على فرص مرتبطة بتصميم الواجهات والمنتجات المدعومة بالذكاء الاصطناعي.",
     education: "أدرس حالياً",
-    educationText: "هندسة البرمجيات · المعهد التقاني للحاسوب، جامعة حمص",
+    educationText: "السنة الثانية · المعهد التقاني للحاسوب، جامعة حمص · حمص، سوريا",
     projectsLabel: "أعمال مختارة",
     projectsTitle: "بعض المشاريع التي أعمل عليها.",
     viewProject: "عرض المشروع",
@@ -62,11 +62,11 @@ const copy = {
     details: "تفاصيل المشروع",
     writingLabel: "أفكار خارج الشاشة",
     writingTitle: "أفكار تستحق المشاركة.",
-    writingText: "أشارك محتوى تقنياً عبر @codewhiz.1 وأعمل على كتاب بعنوان ميزان الروح (Mezan Al-Rouh).",
-    writingLink: "تابع codewhiz.1 على إنستغرام",
+    writingText: "أشارك تحديثاتي عبر إنستغرام وأطوّر مشاريعي البرمجية على GitHub.",
+    writingLink: "تابع يازد على إنستغرام",
     contactLabel: "هل لديك فكرة جميلة؟",
     contactTitle: "لنجعلها واقعاً.",
-    contactText: "للتعاون أو تبادل الأفكار أو حتى إلقاء التحية، راسلني أو تابعني على GitHub وإنستغرام ولينكدإن ويوتيوب.",
+    contactText: "لفرص العمل المبتدئة في تطوير البرمجيات أو المشاريع ذات الصلة، راسلني أو تواصل معي على إنستغرام وGitHub.",
     email: "راسلني",
     footer: "صُمم ونُفذ بعناية.",
     language: "English",
@@ -117,8 +117,17 @@ export function PortfolioPage({ locale }: { locale: Locale }) {
               {text.availability}
             </p>
             <h1 id="hero-title" className="max-w-3xl text-4xl font-semibold leading-[1.08] tracking-[-0.055em] sm:text-6xl lg:text-7xl">
-              {profile.name}
-              <span className="mt-2 block text-[var(--muted)]" lang="ar" dir="rtl">{profile.nameArabic}</span>
+              {isArabic ? (
+                <>
+                  <span lang="ar" dir="rtl">{profile.nameArabic}</span>
+                  <span className="mt-2 block text-[var(--muted)]" lang="en" dir="ltr">{profile.name}</span>
+                </>
+              ) : (
+                <>
+                  {profile.name}
+                  <span className="mt-2 block text-[var(--muted)]" lang="ar" dir="rtl">{profile.nameArabic}</span>
+                </>
+              )}
             </h1>
             <p className="mt-7 text-sm font-medium text-[var(--accent)] sm:text-base">{text.role}</p>
             <p className="mt-3 max-w-2xl text-xl leading-relaxed text-white/90 sm:text-2xl">{text.intro}</p>
