@@ -4,10 +4,10 @@ import { SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "يازد الأشقر | مطور React وNext.js يبحث عن فرصة عمل",
+    absolute: "يازد الأشقر | Yazed Al-Ashkar — معرض أعمال",
   },
   description:
-    "يازد الأشقر، طالب سنة ثانية في المعهد التقاني للحاسوب بجامعة حمص، سوريا. مطور واجهات ويب باستخدام React وNext.js، يبحث عن فرصة عمل مبتدئة في البرمجيات وتطوير الويب.",
+    "يازد الأشقر، مطور واجهات ويب وباحث عن فرصة عمل مبتدئة، ومؤلف رواية ما تتركه الأعماق وكتاب ميزان الروح. اعرف عنه وعن مشاريعه وكتبه العربية.",
   alternates: {
     canonical: `${SITE_URL}/ar`,
     languages: {

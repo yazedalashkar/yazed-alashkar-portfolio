@@ -32,6 +32,65 @@ export type Project = {
   featured: boolean;
 };
 
+export type Book = {
+  slug: string;
+  titleAr: string;
+  titleEn: string;
+  cover: string;
+  coverAltAr: string;
+  coverAltEn: string;
+  year: number;
+  pages: number;
+  language: "Arabic";
+  categoriesAr: string[];
+  categoriesEn: string[];
+  descriptionAr: string;
+  descriptionEn: string;
+  kutobatiUrl: string;
+  noorUrl: string;
+};
+
+export const books: Book[] = [
+  {
+    slug: "ma-tatruku-al-aamaq",
+    titleAr: "رواية ما تتركه الأعماق",
+    titleEn: "What the Depths Leave Behind",
+    cover: "/ma-tatruku-al-aamaq.jpg",
+    coverAltAr: "غلاف رواية ما تتركه الأعماق",
+    coverAltEn: "Cover of the novel What the Depths Leave Behind",
+    year: 2026,
+    pages: 11,
+    language: "Arabic",
+    categoriesAr: ["روايات"],
+    categoriesEn: ["Novel"],
+    descriptionAr:
+      "رواية تتأمل الأعماق الداخلية وما لا يستطيع الإنسان قوله أو نسيانه، عبر رحلة جيل يعيش على هامش زمن قاسٍ ويواجه ضيق الواقع وملامح الندوب دون أن تتحول إلى قيود. والحب فيها اختيار ومسؤولية وصون لما نحب، لا مهرباً ولا وعداً بحياة بلا تعب.",
+    descriptionEn:
+      "A novel reflecting on inner depths and what people leave unspoken or unforgettable. It follows a generation at the margins of a harsh era, the tension between hope and disappointment, and a search for self-understanding through scars, love, memory, and responsibility.",
+    kutobatiUrl: "https://www.ktobati.com/book/رواية-ما-تتركه-الأعماق",
+    noorUrl: "https://noor-book.com/abfx4he",
+  },
+  {
+    slug: "mizan-al-ruh",
+    titleAr: "ميزان الروح",
+    titleEn: "The Balance of the Soul",
+    cover: "/mizan-al-ruh.jpg",
+    coverAltAr: "غلاف كتاب ميزان الروح",
+    coverAltEn: "Cover of The Balance of the Soul",
+    year: 2025,
+    pages: 11,
+    language: "Arabic",
+    categoriesAr: ["الفلسفة والفكر", "روايات فلسفية"],
+    categoriesEn: ["Philosophy and Thought", "Philosophical Fiction"],
+    descriptionAr:
+      "تأملات في الأعباء والصراعات الخفية داخل الإنسان، والمسافة بين ما نحن عليه وما نحاول أن نصير إليه. يدعو الكتاب إلى المعرفة بالنفس والصبر والتخلي والتصالح مع الماضي، واكتشاف معنى جديد وإمكان للبدايات من وسط المشقة.",
+    descriptionEn:
+      "Reflections on the unseen burdens and struggles within people, and the distance between who we are and who we hope to become. The book explores self-knowledge, patience, letting go, reconciliation with the past, and finding meaning and renewal through hardship.",
+    kutobatiUrl: "https://www.ktobati.com/book/كتاب-ميزان-الروح",
+    noorUrl: "https://noor-book.com/4twqzmy",
+  },
+];
+
 export const projects: Project[] = [
   {
     slug: "untrap",

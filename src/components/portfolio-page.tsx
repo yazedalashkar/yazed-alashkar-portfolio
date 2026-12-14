@@ -1,5 +1,5 @@
 import Image from "next/image";
-import { profile, projects } from "@/data/profile";
+import { books, profile, projects } from "@/data/profile";
 import { getStructuredData } from "@/lib/schema";
 
 type Locale = "en" | "ar";
@@ -12,6 +12,7 @@ const copy = {
     navAbout: "About",
     navProjects: "Projects",
     navWriting: "Writing",
+    navBooks: "Books",
     navContact: "Contact",
     role: "React & Next.js developer · seeking an opportunity",
     intro: "I’m looking for an opportunity to grow by building useful software.",
@@ -31,6 +32,15 @@ const copy = {
     writingLabel: "Beyond the screen",
     writingTitle: "Ideas worth sharing.",
     writingText: "I share updates on Instagram and keep building software projects on GitHub.",
+    booksLabel: "Published writing",
+    booksTitle: "Two books, two journeys inward.",
+    booksText: "Arabic fiction and reflective writing exploring memory, hope, identity, and renewal.",
+    bookAuthor: "Author",
+    bookPages: "pages",
+    readKutobati: "Read on Kutobati",
+    readNoor: "Read on Noor Book",
+    library: "Library",
+    bookDetails: "Book details",
     writingLink: "Follow Yazed on Instagram",
     contactLabel: "Have a good one in mind?",
     contactTitle: "Let's make it real.",
@@ -44,6 +54,7 @@ const copy = {
     navAbout: "نبذة",
     navProjects: "المشاريع",
     navWriting: "المحتوى",
+    navBooks: "الكتب",
     navContact: "تواصل",
     role: "مطور واجهات ويب بـ React وNext.js · متاح لفرص عمل مبتدئة",
     intro: "أبحث عن فرصة أبدأ من خلالها مسيرتي في تطوير البرمجيات.",
@@ -63,6 +74,15 @@ const copy = {
     writingLabel: "أفكار خارج الشاشة",
     writingTitle: "أفكار تستحق المشاركة.",
     writingText: "أشارك تحديثاتي عبر إنستغرام وأطوّر مشاريعي البرمجية على GitHub.",
+    booksLabel: "إصداراتي الأدبية",
+    booksTitle: "كتابان، ورحلتان نحو الداخل.",
+    booksText: "أعمال عربية في الرواية والتأمل، تبحث في الذاكرة والأمل والهوية وملكات التجدد.",
+    bookAuthor: "المؤلف",
+    bookPages: "صفحات",
+    readKutobati: "اقرأ في كتوباتي",
+    readNoor: "اقرأ في مكتبة نور",
+    library: "المكتبة",
+    bookDetails: "تفاصيل الكتاب",
     writingLink: "تابع يازد على إنستغرام",
     contactLabel: "هل لديك فكرة جميلة؟",
     contactTitle: "لنجعلها واقعاً.",
@@ -95,6 +115,7 @@ export function PortfolioPage({ locale }: { locale: Locale }) {
         <nav aria-label={isArabic ? "التنقل الرئيسي" : "Main navigation"} className="flex items-center gap-5 text-sm text-[var(--muted)] max-sm:gap-3">
           <a className="hidden transition hover:text-white sm:inline" href="#about">{text.navAbout}</a>
           <a className="hidden transition hover:text-white sm:inline" href="#projects">{text.navProjects}</a>
+          <a className="hidden transition hover:text-white sm:inline" href="#books">{text.navBooks}</a>
           <a className="hidden transition hover:text-white sm:inline" href="#writing">{text.navWriting}</a>
           <a className="hidden transition hover:text-white sm:inline" href="#contact">{text.navContact}</a>
           <a
@@ -145,9 +166,9 @@ export function PortfolioPage({ locale }: { locale: Locale }) {
             <div className="absolute size-48 rounded-full bg-[var(--accent)] opacity-10 blur-3xl" />
             <Image
               src="/profile-avatar.jpg"
-              alt={profile.name}
-              width={720}
-              height={1290}
+              alt={isArabic ? "يازد الأشقر يظهر في صورة شخصية، بملامح واضحة من الوجه وجزء من الجسد العلوي" : "Yazed Al-Ashkar in a portrait showing his face and upper body"}
+              width={941}
+              height={1255}
               sizes="(max-width: 768px) 280px, 320px"
               loading="eager"
               className="relative z-10 size-full object-contain"
@@ -193,6 +214,76 @@ export function PortfolioPage({ locale }: { locale: Locale }) {
                   >
                     <Arrow diagonal />
                   </a>
+                </div>
+              </article>
+            ))}
+          </div>
+        </section>
+
+        <section id="books" className="section-anchor border-t border-white/10 py-20" aria-labelledby="books-title">
+          <div className="mb-9 flex flex-wrap items-end justify-between gap-5">
+            <div>
+              <p className="eyebrow">{text.booksLabel}</p>
+              <h2 id="books-title" className="mt-3 max-w-2xl text-3xl font-semibold tracking-tight sm:text-4xl">{text.booksTitle}</h2>
+              <p className="mt-4 max-w-2xl leading-7 text-[var(--muted)]">{text.booksText}</p>
+            </div>
+            <span className="text-sm text-[var(--muted)]">0{books.length} / {isArabic ? "كتب" : "books"}</span>
+          </div>
+          <div className="grid gap-5 md:grid-cols-2">
+            {books.map((book, index) => (
+              <article key={book.slug} className="glass grid min-w-0 gap-6 rounded-3xl p-5 sm:grid-cols-[180px_1fr] sm:p-6">
+                <a
+                  className="group relative mx-auto block w-full max-w-[180px] overflow-hidden rounded-2xl border border-white/10 bg-black/20"
+                  href={`/books/${book.slug}`}
+                  aria-label={`${text.bookDetails}: ${isArabic ? book.titleAr : book.titleEn}`}
+                >
+                  <span className="absolute start-3 top-3 z-10 rounded-full border border-white/10 bg-black/60 px-2.5 py-1 text-xs font-semibold text-[var(--accent)] backdrop-blur">0{index + 1}</span>
+                  <Image
+                    src={book.cover}
+                    alt={isArabic ? book.coverAltAr : book.coverAltEn}
+                    width={720}
+                    height={1080}
+                    sizes="(max-width: 640px) calc(100vw - 64px), 180px"
+                    className="aspect-[2/3] size-full object-cover transition duration-300 group-hover:scale-[1.03]"
+                  />
+                </a>
+                <div className="flex min-w-0 flex-col">
+                  <div className="flex flex-wrap gap-2">
+                    {(isArabic ? book.categoriesAr : book.categoriesEn).map((category) => (
+                      <span key={category} className="rounded-full border border-white/10 px-3 py-1 text-xs text-[var(--muted)]">{category}</span>
+                    ))}
+                  </div>
+                  <h3 className="mt-4 text-2xl font-semibold leading-tight tracking-tight">
+                    {isArabic ? book.titleAr : book.titleEn}
+                  </h3>
+                  <p className="mt-2 text-sm text-[var(--accent)]">{text.bookAuthor}: {profile.nameArabic}</p>
+                  <p className="mt-4 text-sm leading-6 text-[var(--muted)]">{isArabic ? book.descriptionAr : book.descriptionEn}</p>
+                  <dl className="mt-4 grid grid-cols-3 gap-2 text-xs text-[var(--muted)]">
+                    <div><dt>{isArabic ? "الإصدار" : "Published"}</dt><dd className="mt-1 font-semibold text-white">{book.year}</dd></div>
+                    <div><dt>{isArabic ? "الصفحات" : "Length"}</dt><dd className="mt-1 font-semibold text-white">{book.pages} {text.bookPages}</dd></div>
+                    <div><dt>{isArabic ? "اللغة" : "Language"}</dt><dd className="mt-1 font-semibold text-white">{isArabic ? "العربية" : "Arabic"}</dd></div>
+                  </dl>
+                  <div className="mt-5 grid gap-2">
+                    <a
+                      className="inline-flex items-center justify-between rounded-full bg-[var(--accent)] px-4 py-3 text-sm font-semibold text-[#11170c] transition hover:brightness-110"
+                      href={book.kutobatiUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      aria-label={`${text.readKutobati}: ${isArabic ? book.titleAr : book.titleEn} — Kutobati`}
+                    >
+                      <span>{text.readKutobati}</span><span aria-hidden="true">↗</span>
+                    </a>
+                    <a
+                      className="inline-flex items-center justify-between rounded-full border border-white/15 px-4 py-3 text-sm font-semibold transition hover:border-[var(--accent)]"
+                      href={book.noorUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      aria-label={`${text.readNoor}: ${isArabic ? book.titleAr : book.titleEn} — Noor Book`}
+                    >
+                      <span>{text.readNoor}</span><span aria-hidden="true">↗</span>
+                    </a>
+                  </div>
+                  <p className="mt-3 text-xs text-[var(--muted)]">{text.library}: Kutobati · مكتبة نور</p>
                 </div>
               </article>
             ))}

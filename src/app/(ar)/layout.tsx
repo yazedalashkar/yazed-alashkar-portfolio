@@ -14,7 +14,7 @@ const arabic = IBM_Plex_Sans_Arabic({
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: "يازد الأشقر | Yazed Al-Ashkar — مطور واجهات وحلول ذكاء اصطناعي",
+    default: "يازد الأشقر | Yazed Al-Ashkar — معرض أعمال",
     template: "%s | Yazed Al-Ashkar (يازد الأشقر)",
   },
   description:
@@ -34,15 +34,15 @@ export const metadata: Metadata = {
     alternateLocale: ["en_US"],
     url: `${SITE_URL}/ar`,
     siteName: "Yazed Al-Ashkar",
-    title: "يازد الأشقر | Yazed Al-Ashkar — مطور واجهات وحلول ذكاء اصطناعي",
+    title: "يازد الأشقر | Yazed Al-Ashkar — معرض أعمال",
     description: "مطور واجهات ويب وبانٍ لحلول الذكاء الاصطناعي. طالب هندسة برمجيات.",
-    images: [{ url: "/api/og?lang=ar", width: 1200, height: 630, alt: "يازد الأشقر — مطور واجهات وحلول ذكاء اصطناعي" }],
+    images: [{ url: "/profile-avatar.jpg", width: 941, height: 1255, alt: "صورة يازد الأشقر الشخصية" }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "يازد الأشقر | Yazed Al-Ashkar",
+    title: "يازد الأشقر | Yazed Al-Ashkar — معرض أعمال",
     description: "مطور واجهات ويب وبانٍ لحلول الذكاء الاصطناعي.",
-    images: ["/api/og?lang=ar"],
+    images: ["/profile-avatar.jpg"],
   },
   robots: { index: true, follow: true },
 };

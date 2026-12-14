@@ -2,7 +2,7 @@ import type { MetadataRoute } from "next";
 
 export default function manifest(): MetadataRoute.Manifest {
   return {
-    name: "Yazed Al-Ashkar — Portfolio",
+    name: "Yazed Al-Ashkar | يازد الأشقر — Portfolio",
     short_name: "Yazed",
     description: "Front-end web developer and AI solutions builder.",
     start_url: "/",

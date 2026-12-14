@@ -1,4 +1,4 @@
-import { profile, projects } from "@/data/profile";
+import { books, profile, projects } from "@/data/profile";
 import { SITE_URL } from "@/lib/site";
 
 export function getStructuredData() {
@@ -12,6 +12,7 @@ export function getStructuredData() {
         "@id": personId,
         name: profile.nameArabic,
         alternateName: profile.name,
+        image: `${SITE_URL}/profile-avatar.jpg`,
         jobTitle: profile.role,
         description:
           "طالب سنة ثانية في المعهد التقاني للحاسوب بجامعة حمص في سوريا، ومطور واجهات ويب باستخدام React وNext.js يبحث عن فرصة عمل مبتدئة.",
@@ -53,6 +54,29 @@ export function getStructuredData() {
             applicationCategory: project.category,
             description: project.description,
             creator: { "@id": personId },
+          },
+        })),
+      },
+      {
+        "@type": "ItemList",
+        "@id": `${SITE_URL}/#featured-books`,
+        name: "كتب يازد الأشقر",
+        itemListElement: books.map((book, index) => ({
+          "@type": "ListItem",
+          position: index + 1,
+          item: {
+            "@type": "Book",
+            name: book.titleAr,
+            alternateName: book.titleEn,
+            inLanguage: "ar",
+            numberOfPages: book.pages,
+            datePublished: String(book.year),
+            image: `${SITE_URL}${book.cover}`,
+            description: book.descriptionAr,
+            genre: book.categoriesAr,
+            author: { "@id": personId },
+            url: `${SITE_URL}/books/${book.slug}`,
+            sameAs: [book.kutobatiUrl, book.noorUrl],
           },
         })),
       },

@@ -12,7 +12,7 @@ const inter = Inter({
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: "Yazed Al-Ashkar | يازد الأشقر — Front-End Developer & AI Solutions",
+    default: "Yazed Al-Ashkar | يازد الأشقر — Portfolio",
     template: "%s | Yazed Al-Ashkar (يازد الأشقر)",
   },
   description:
@@ -35,13 +35,13 @@ export const metadata: Metadata = {
     title: "Yazed Al-Ashkar | يازد الأشقر — Front-End Developer & AI Solutions",
     description:
       "Front-end web developer and AI solutions builder, sharing projects, technical content, and ideas.",
-    images: [{ url: "/api/og?lang=en", width: 1200, height: 630, alt: "Yazed Al-Ashkar — Front-End Developer & AI Solutions" }],
+    images: [{ url: "/profile-avatar.jpg", width: 941, height: 1255, alt: "Yazed Al-Ashkar portrait" }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Yazed Al-Ashkar | يازد الأشقر — Front-End Developer & AI Solutions",
+    title: "Yazed Al-Ashkar | يازد الأشقر — Portfolio",
     description: "Front-end web developer and AI solutions builder.",
-    images: ["/api/og?lang=en"],
+    images: ["/profile-avatar.jpg"],
   },
   robots: { index: true, follow: true },
 };
