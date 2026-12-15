@@ -318,6 +318,7 @@ export function PortfolioPage({ locale }: { locale: Locale }) {
             <div className="mt-10 flex flex-wrap gap-x-6 gap-y-3 border-t border-white/10 pt-6 text-sm text-[var(--muted)]">
               <a className="hover:text-white" href={profile.socials.github} target="_blank" rel="noopener noreferrer">GitHub <Arrow diagonal /></a>
               <a className="hover:text-white" href={profile.socials.instagram} target="_blank" rel="noopener noreferrer">Instagram · {profile.handle} <Arrow diagonal /></a>
+              <a className="hover:text-white" href={profile.socials.facebook} target="_blank" rel="noopener noreferrer" aria-label={isArabic ? "صفحة يازد الأشقر الشخصية على فيسبوك" : "Yazed Al-Ashkar's Facebook profile"}>Facebook · {isArabic ? "الصفحة الشخصية" : "Yazed Al-Ashkar"} <Arrow diagonal /></a>
               <a className="hover:text-white" href={profile.socials.linkedin} target="_blank" rel="noopener noreferrer">LinkedIn <Arrow diagonal /></a>
               <a className="hover:text-white" href={profile.socials.youtube} target="_blank" rel="noopener noreferrer">YouTube <Arrow diagonal /></a>
             </div>

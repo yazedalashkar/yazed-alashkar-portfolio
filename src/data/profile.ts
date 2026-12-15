@@ -10,6 +10,7 @@ export const profile = {
   socials: {
     github: "https://github.com/yazedalashkar",
     instagram: "https://instagram.com/lia.yazed",
+    facebook: "https://www.facebook.com/lia.yazed",
     linkedin: "https://www.linkedin.com/in/yazed-alashkar-160621351",
     youtube: "https://youtube.com/@mus-aic?si=jm5oj3VEcrbfMLzk",
     // TODO: Replace with Yazed's verified X URL.

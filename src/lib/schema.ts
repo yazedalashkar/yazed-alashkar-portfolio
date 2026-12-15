@@ -28,6 +28,7 @@ export function getStructuredData() {
         sameAs: [
           profile.socials.github,
           profile.socials.instagram,
+          profile.socials.facebook,
           profile.socials.linkedin,
           profile.socials.youtube,
         ],
